@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.airflow
+logs/
+data/raw/
+data/processed/
+*.csv
